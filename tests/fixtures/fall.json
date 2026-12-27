@@ -1,0 +1,123 @@
+{
+ "model": "rtmpose-coco17",
+ "width": 1152,
+ "height": 864,
+ "people": [
+  {
+   "id": 0,
+   "bbox": [
+    360.84,
+    377.7,
+    805.64,
+    660.25
+   ],
+   "score": 0.9145,
+   "keypoints": [
+    {
+     "name": "nose",
+     "x": 522.42,
+     "y": 400.25,
+     "confidence": 0.8941
+    },
+    {
+     "name": "left_eye",
+     "x": 516.63,
+     "y": 394.46,
+     "confidence": 0.8703
+    },
+    {
+     "name": "right_eye",
+     "x": 513.74,
+     "y": 397.35,
+     "confidence": 0.9183
+    },
+    {
+     "name": "left_ear",
+     "x": 513.74,
+     "y": 406.04,
+     "confidence": 0.8191
+    },
+    {
+     "name": "right_ear",
+     "x": 497.81,
+     "y": 413.28,
+     "confidence": 0.9601
+    },
+    {
+     "name": "left_shoulder",
+     "x": 541.25,
+     "y": 432.1,
+     "confidence": 0.9295
+    },
+    {
+     "name": "right_shoulder",
+     "x": 481.88,
+     "y": 448.03,
+     "confidence": 0.915
+    },
+    {
+     "name": "left_elbow",
+     "x": 586.13,
+     "y": 443.69,
+     "confidence": 0.9242
+    },
+    {
+     "name": "right_elbow",
+     "x": 434.1,
+     "y": 466.85,
+     "confidence": 1.0101
+    },
+    {
+     "name": "left_wrist",
+     "x": 636.81,
+     "y": 440.79,
+     "confidence": 0.9229
+    },
+    {
+     "name": "right_wrist",
+     "x": 396.46,
+     "y": 442.24,
+     "confidence": 1.0063
+    },
+    {
+     "name": "left_hip",
+     "x": 596.27,
+     "y": 508.84,
+     "confidence": 0.8815
+    },
+    {
+     "name": "right_hip",
+     "x": 557.17,
+     "y": 533.46,
+     "confidence": 0.8551
+    },
+    {
+     "name": "left_knee",
+     "x": 678.8,
+     "y": 510.29,
+     "confidence": 0.9487
+    },
+    {
+     "name": "right_knee",
+     "x": 625.23,
+     "y": 553.73,
+     "confidence": 0.8565
+    },
+    {
+     "name": "left_ankle",
+     "x": 758.43,
+     "y": 562.41,
+     "confidence": 0.9234
+    },
+    {
+     "name": "right_ankle",
+     "x": 696.17,
+     "y": 624.67,
+     "confidence": 0.9114
+    }
+   ]
+  }
+ ],
+ "processing_ms": 80,
+ "cost_usd": 0.01
+}
